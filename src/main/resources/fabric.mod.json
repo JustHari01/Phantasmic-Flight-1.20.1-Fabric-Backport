@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "phantomfall",
+	"version": "${version}",
+	"name": "Phantasmic Flight (UNOFFICIAL)",
+	"description": "Rework phantoms as an early game flight method",
+	"authors": [
+		"ThePotatoArchivist"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/phantasmic-flight",
+		"sources": "https://github.com/JustHari01/Phantasmic-Flight-1.20.1-Fabric-Backport"
+	},
+	"license": "LGPL-3.0-or-later",
+	"icon": "assets/phantomfall/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"archives.tater.phantomfall.PhantomFall"
+		],
+		"client": [
+			"archives.tater.phantomfall.PhantomFallClient"
+		]
+	},
+	"mixins": [
+		"phantomfall.mixins.json",
+		{
+			"config": "phantomfall.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"mcqoy": "*"
+	}
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "archives.tater.phantomfall.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BedBlockMixin",
+    "EntityMixin", "PickupMixin",
+    "FireworkRocketItemMixin",
+    "GameRulesMixin",
+    "MobEntityMixin",
+    "PhantomEntityMixin",
+    "PlayerEntityMixin",
+    "ProjectileUtilMixin",
+    "ServerPlayerEntityMixin",
+    "bettercombat.TargetHelperMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "plugin": "archives.tater.phantomfall.PhantomFallMixinConfigPlugin"
+}

@@ -1,0 +1,21 @@
+plugins { id 'fabric-loom' version '1.13.6' }
+group = 'dev.justhari.phantomfall'
+version = '1.3.3+1.20.1-unofficial.1'
+repositories {
+    mavenCentral()
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.2+1.20.1'
+}
+tasks.withType(JavaCompile).configureEach { options.release=17 }
+jar { from 'LICENSE' }
+
+sourceSets.main.java.srcDir 'src/client/java'
+sourceSets.main.resources.srcDir 'src/client/resources'
+repositories { maven { url='https://repo.sleeping.town/' } }
+dependencies { implementation include('folk.sisby:kaleido-config:0.3.1+1.3.1') }
+processResources { filesMatching('fabric.mod.json'){expand(version:project.version)} }
+jar { from 'COPYING', 'README.md' }
